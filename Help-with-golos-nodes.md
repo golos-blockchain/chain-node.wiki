@@ -4,9 +4,9 @@
 https://files.rudex.org/golos_14.08.2019/blockchain/block_log
 
 А здесь скомпиленые бинарники v0.21.0_fix:
-cli_wallet:
+- cli_wallet:
 https://files.rudex.org/golos_14.08.2019/cli_wallet
-golosd:
+- golosd:
 https://files.rudex.org/golos_14.08.2019/golosd
 
 # Установка ноды (node install)
